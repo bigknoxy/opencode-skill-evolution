@@ -24,6 +24,8 @@ jobs:
         run: bun test
 
       - name: Lint commits
-        uses: wagoid/commitlint-github-action@v6
-        with:
-          configFile: .github/commitlintrc.yml
+        run: >
+          bunx commitlint
+          --config .github/commitlintrc.yml
+          --from "${{ github.event.pull_request.base.sha }}"
+          --to "${{ github.event.pull_request.head.sha }}"
