@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.3](https://github.com/bigknoxy/opencode-skill-evolution/compare/v1.0.2...v1.0.3) (2026-12-08)
+
+
+### Bug Fixes
+
+* **deps:** resolve Dependabot security alerts ([#20](https://github.com/bigknoxy/opencode-skill-evolution/issues/20)) ([1dce552](https://github.com/bigknoxy/opencode-skill-evolution/commit/1dce5520cc673599cde531d0517055058d6e9eb0))
+* **security:** adopt org security workflow ([62b23c0](https://github.com/bigknoxy/opencode-skill-evolution/commit/62b23c05242bbe71960079d1dfb5e421d4917219))
+
 ## [1.0.1](https://github.com/bigknoxy/opencode-skill-evolution/compare/v1.0.0...v1.0.1) (2026-04-04)
 
 

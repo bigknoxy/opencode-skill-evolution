@@ -1,6 +1,6 @@
 {
   "name": "opencode-skill-evolution",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "OpenCode plugin that learns from skill usage and suggests relevant skills automatically",
   "type": "module",
   "main": "./dist/index.js",
